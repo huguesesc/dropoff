@@ -1,3 +1,13 @@
 # Nell mascot poses
 
-Transparent PNG assets for Nell, the AI Health & Fitness Coach. The pack is in progress; only verified exports are added here.
+Nine individual, 1254 × 1254 RGBA PNGs with transparent backgrounds, ready to review or import into the app. These are assets only; no app changes are included.
+
+- [wave](wave.png)
+- [thoughtful](thoughtful.png)
+- [nutrition](nutrition.png)
+- [training](training.png)
+- [recovery](recovery.png)
+- [progress](progress.png)
+- [balance](balance.png)
+- [success](success.png)
+- [guardian](guardian.png)
